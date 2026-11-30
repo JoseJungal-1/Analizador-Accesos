@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+alertas.csv
+alertas_sin_alertas.csv
+informe.html
